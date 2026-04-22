@@ -46,10 +46,10 @@ function SliceSection({
   children: React.ReactNode;
 }) {
   return (
-    <section className="grid gap-10 border-t border-[#e7dfd4] px-10 py-14 lg:grid-cols-[0.88fr_1.12fr]">
+    <section className="grid gap-8 border-t border-[#e7dfd4] px-6 py-10 md:px-10 md:py-14 lg:grid-cols-[0.88fr_1.12fr]">
       <div>
         <Marker number={number} />
-        <h2 className="max-w-sm text-[3.2rem] leading-[0.95] tracking-[-0.06em] text-[#141918]">
+        <h2 className="max-w-sm text-[2.6rem] leading-[0.95] tracking-[-0.06em] text-[#141918] md:text-[3.2rem]">
           {title}
         </h2>
         <p className="mt-6 max-w-[26rem] text-base leading-8 text-[#566562]">{description}</p>
@@ -72,13 +72,13 @@ export default function HomePage() {
         <div className="grid gap-4 lg:grid-cols-2">
           <Slice>
             <SiteHeader />
-            <div className="px-10 pt-8">
-              <section className="grid items-center gap-10 py-12 lg:grid-cols-[0.84fr_1.16fr]">
+            <div className="px-6 pt-6 md:px-10 md:pt-8">
+              <section className="grid items-center gap-8 py-10 md:py-12 lg:grid-cols-[0.84fr_1.16fr]">
                 <div className="max-w-md">
                   <p className="mb-8 text-[11px] uppercase tracking-[0.28em] text-[#2a807b]">
                     Uma nova lente para a radiologia
                   </p>
-                  <h1 className="text-[4.9rem] leading-[0.9] tracking-[-0.08em] text-[#141918]">
+                  <h1 className="text-[3.4rem] leading-[0.9] tracking-[-0.08em] text-[#141918] md:text-[4.9rem]">
                     O sistema operacional para a imagem médica.
                   </h1>
                   <p className="mt-8 text-[1.1rem] leading-8 text-[#556360]">
@@ -119,7 +119,7 @@ export default function HomePage() {
             >
               <WorklistVisual className="mx-auto max-w-[26rem]" />
             </SliceSection>
-            <div className="border-t border-[#e7dfd4] px-10 py-7">
+            <div className="border-t border-[#e7dfd4] px-6 py-6 md:px-10 md:py-7">
               <div className="flex items-center justify-between border-y border-[#e7dfd4] py-5 text-[10px] uppercase tracking-[0.24em] text-[#6f7d7a]">
                 <span>Desenhado com radiologistas. Construído com IA. Operado pela laudos.ai.</span>
                 <span>x</span>
@@ -185,12 +185,12 @@ export default function HomePage() {
                 </div>
               </div>
             </SliceSection>
-            <section className="border-t border-[#e7dfd4] px-10 py-14">
+            <section className="border-t border-[#e7dfd4] px-6 py-10 md:px-10 md:py-14">
               <Marker number="07" />
-              <h2 className="max-w-sm text-[3.2rem] leading-[0.95] tracking-[-0.06em] text-[#141918]">
+              <h2 className="max-w-sm text-[2.6rem] leading-[0.95] tracking-[-0.06em] text-[#141918] md:text-[3.2rem]">
                 Confiado por times que puxam a saúde para frente.
               </h2>
-              <div className="mt-14 grid gap-8 text-center text-[2.3rem] leading-none tracking-[-0.05em] text-[#232b2a] md:grid-cols-4">
+              <div className="mt-10 grid gap-8 text-center text-[1.6rem] leading-none tracking-[-0.05em] text-[#232b2a] md:mt-14 md:text-[2.3rem] md:grid-cols-4">
                 <span>Clínica Atlas</span>
                 <span>Grupo Vitta</span>
                 <span>Núcleo Prisma</span>
@@ -209,7 +209,7 @@ export default function HomePage() {
               </div>
             </SliceSection>
             <QuoteVisual />
-            <footer className="px-10 py-12">
+            <footer className="px-6 py-10 md:px-10 md:py-12">
               <div className="grid gap-10 md:grid-cols-[1.2fr_0.8fr_0.8fr]">
                 <div>
                   <p className="text-[2rem] tracking-[-0.06em]">sagittal.health</p>
